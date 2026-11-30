@@ -1013,3 +1013,59 @@ _Nota de la corrida: semana con poca noticia fechada y verificable (varios sitio
 - Qué se probaría: investigar un rubro concreto (por ejemplo, "comida para mascotas en Chile") y sacar las 5 quejas y las 5 preguntas más repetidas del último mes; comparar con hacer lo mismo a mano.
 - Resultado esperado: una lista de temas para contenido y de objeciones para responder en la venta, lograda en minutos en vez de una tarde de scroll.
 - Objeción típica: "en Chile no se habla tanto en Reddit" → cierto, por eso se muestra también con YouTube y TikTok, y se dice claramente que es una señal y no una encuesta.
+
+## Semana del 2026-11-30
+
+### 1. Seguimiento ley de datos personales: el 1 de diciembre era la fecha original, y la postergación a octubre de 2027 ya habría sido publicada
+**Fuente:** https://impulsify.cl/impulsos/ley-21719-datos-personales-entrada-en-vigencia (contexto del despacho y votación: https://www.df.cl/df-lab/tech-empresas/congreso-despacha-a-ley-proyecto-que-posterga-la-entrada-en-vigencia-de-la ; https://latendencia.cl/ley-de-datos-personales-se-posterga-hasta-octubre-de-2027-que-cambia-para-empresas-y-personas/)
+**Qué es:** La Cámara despachó la postergación el 17 de noviembre (113 votos a favor) y, según la cobertura, se incluyó una "marcha blanca" para las empresas de menor tamaño que se rechazó para las grandes. Una sola fuente informa que la postergación se publicó el 23 de noviembre como Ley 21.855; no encontramos una segunda fuente que lo confirme, así que hay que revisar LeyChile (bcn.cl) antes de grabar. Si se confirma, la nueva fecha es el 15 de octubre de 2027.
+**Ángulo para Nexo.IA:** Video corto de "qué cambió mañana (y qué no)": "El 1 de diciembre no pasó nada… y ese es justamente el riesgo".
+- Contexto del problema: muchos dueños escucharon "se postergó la ley" y lo entendieron como "no tengo que hacer nada", mientras siguen conectando WhatsApp, planillas y bots con datos de clientes.
+- Qué se probaría: con la plantilla de inventario de datos de la semana pasada, mostrar en 10 minutos qué tendría que tener listo una pyme de servicios antes de octubre de 2027, y qué conviene hacer ya (por ejemplo, avisar que atiende una IA).
+- Resultado esperado: un calendario simple de 3 hitos hasta 2027 y la idea de que la marcha blanca es tiempo para ordenar, no para olvidar.
+- Objeción típica: "si la postergaron, es porque nunca la van a aplicar" → la ley ya está publicada desde 2024; lo que se movió es la fecha, y una filtración de datos de clientes daña igual con o sin multa. Aclarar que es orientación general, no asesoría legal.
+
+### 2. n8n lanza "Nod": un asistente de código abierto que hace trámites en sitios web reales y se maneja desde WhatsApp
+**Fuente:** https://github.com/n8n-io/nod (anuncio: https://blog.n8n.io/meet-nod ; en el trending semanal: https://github.com/trending?since=weekly)
+**Qué es:** Lanzado alrededor del 10 de noviembre por n8n Labs (la misma empresa de la plataforma de automatización n8n) y entre los repos con más estrellas nuevas esta semana (~5.500 en total). Es un agente que corre en tu propio computador con su propio navegador, usa el modelo de IA que elijas (por ejemplo, una cuenta ChatGPT Plus) y recibe pedidos por la app, Telegram o WhatsApp: perseguir facturas impagas, preparar el resumen antes de una reunión, dar de baja suscripciones. Es gratuito, pero está en "vista previa de investigación" y su propio sitio advierte que el control de seguridad es el criterio de un modelo, no una garantía.
+**Ángulo para Nexo.IA:** Prueba en cámara: "Le pedí por WhatsApp a una IA que cobrara mis facturas atrasadas. Esto hizo (y esto no la dejé hacer)".
+- Contexto del problema: el dueño de pyme pierde horas a fin de mes revisando quién no ha pagado y mandando recordatorios uno por uno.
+- Qué se probaría: instalar Nod en un computador de prueba, darle una planilla de facturas ficticias y pedirle por WhatsApp que redacte y envíe recordatorios; mostrar cuándo se detiene a pedir permiso.
+- Resultado esperado: ver que la tarea se resuelve en minutos, pero que lo valioso es el "¿apruebas este envío?" antes de actuar; regla para el público: ninguna IA cobra sin que tú apruebes el primer mensaje.
+- Objeción típica: "no le voy a dar mis claves a un robot" → justamente por eso se muestra la bóveda de claves y el registro de acciones; y si no estás cómodo, se usa solo para redactar y tú envías.
+
+### 3. Google exige aprobación humana antes de que un agente de IA mande correos o comparta archivos de Drive fuera de la empresa
+**Fuente:** https://www.techrepublic.com/article/news-google-workspace-ai-agent-access/ (resumen: https://finance.biggo.com/news/7e3b323e-7d36-4430-b05c-9d0a3cc52289)
+**Qué es:** Anunciado el 24 de noviembre: en Google Workspace, los agentes de IA externos tendrán que pedir que una persona confirme antes de enviar correos hacia afuera o cambiar permisos de archivos en Drive, según reglas que define el administrador, y todo queda en un registro auditable. Google además está ordenando por qué "puerta" entran los agentes, y desde el 1 de febrero de 2027 restringirá el acceso directo por API. Cobertura de medios; no revisamos el anuncio original de Google.
+**Ángulo para Nexo.IA:** Mito vs. realidad: "Mito: automatizar es que la IA haga todo sola. Realidad: hasta Google ahora obliga a que alguien apruebe".
+- Contexto del problema: la pyme que usa Gmail y Drive teme conectar una IA porque "puede mandar cualquier cosa a cualquiera" o compartir una carpeta con datos de clientes.
+- Qué se probaría: mostrar en la consola de administración de una cuenta Workspace de prueba dónde se ven los agentes conectados, qué permisos tienen y cómo se activa la aprobación para correos externos.
+- Resultado esperado: una lista de 3 acciones que siempre deberían requerir un "sí" humano (correos a clientes, compartir archivos, pagos) y 3 que pueden ir en automático (ordenar, resumir, etiquetar).
+- Objeción típica: "si tengo que aprobar todo, ¿para qué automatizo?" → se aprueba solo lo delicado y con un clic; el trabajo de redactar, buscar y ordenar ya lo hizo la IA.
+
+### 4. Shopify activa la compra dentro de ChatGPT para tiendas elegibles (por ahora, solo ventas a Estados Unidos)
+**Fuente:** https://www.techcon-solution.com/news/2026-11-24-shopify-chatgpt-agentic-checkout/ (detalle de requisitos: https://devcontentops.io/post/2026/11/shopify-chatgpt-agentic-checkout-default)
+**Qué es:** Según la cobertura del changelog de Shopify del 23 de noviembre, el "checkout agéntico" (antes "direct checkout") quedó disponible en ChatGPT y se activa por defecto en tiendas elegibles: el cliente puede encontrar y pagar un producto sin salir del chat. Por ahora exige vender a clientes de EE.UU. y tener el catálogo y las políticas de la tienda completas; se puede desactivar.
+**Ángulo para Nexo.IA:** Video de tendencia aterrizada: "Ya se puede comprar dentro de ChatGPT. En Chile todavía no, pero esto es lo que tu tienda debería ordenar desde hoy".
+- Contexto del problema: cada vez más clientes le preguntan a la IA "¿dónde compro X?" en vez de buscar en Google, y la pyme no sabe si su tienda aparece ni cómo.
+- Qué se probaría: preguntarle a ChatGPT por productos de 3 tiendas chilenas reales (con permiso o propias) y ver si aparecen, con qué precio y con qué errores; revisar qué datos del catálogo faltan (fotos, descripciones, stock, políticas de cambio).
+- Resultado esperado: una checklist de "catálogo listo para la IA" que sirve hoy (también para el Business Hub de ChatGPT, visto el 16 de noviembre) y cuando la compra en el chat llegue a Chile.
+- Objeción típica: "eso es para gringos con Shopify" → la compra en el chat sí, por ahora; pero que la IA recomiende tu tienda depende de que tu información esté clara, y eso aplica a cualquier tienda.
+
+### 5. "OpenAI para Chile": el Gobierno firma un acuerdo que menciona a las pymes, pero sin condiciones ni recursos definidos
+**Fuente:** https://www.emol.com/noticias/Nacional/2026/11/17/1217320/acuerdo-ciencia-openia-lincolao.html (OpenAI: https://openai.com/es-419/index/introducing-openai-for-chile/ ; mirada crítica: https://ecosistemastartup.com/?p=132786)
+**Qué es:** El Ministerio de Ciencia firmó el 16 de noviembre un memorándum con OpenAI, centrado en el uso de IA en el Estado, que según la ministra Lincolao también apoyará a pymes y startups. No compromete inversión ni compras, su texto completo no se ha publicado y no define cómo una pyme podría acceder a programas o mentorías. Días antes se firmó un convenio similar con ElevenLabs (créditos de voz con IA para startups).
+**Ángulo para Nexo.IA:** Mito vs. realidad: "¿El acuerdo con OpenAI le sirve a tu pyme? Lo leí para que no tengas que hacerlo".
+- Contexto del problema: el dueño ve titulares de "Chile firma con OpenAI" y no sabe si eso significa ChatGPT gratis, capacitación o nada.
+- Qué se probaría: separar en pantalla lo que dice el acuerdo (cooperación, Estado primero) de lo que no dice (beneficios concretos para pymes), y listar lo que sí está disponible hoy sin esperar al Gobierno.
+- Resultado esperado: que el público entienda que es un marco a futuro y se lleve 3 recursos concretos y gratuitos para empezar esta semana.
+- Objeción típica: "mejor espero a que el Gobierno lo regale" → puede pasar, pero sin fechas ni condiciones; mientras tanto, una tarea bien automatizada se paga sola en semanas.
+
+### 6. Enseñarles ChatGPT a microemprendedores chilenos subió sus expectativas, pero no cambió cuánto lo usan
+**Fuente:** https://eleconomista.com.ar/tech/mostrarles-emprendedores-chilenos-como-usar-chatgpt-subio-sus-expectativas-pero-uso-ia-n99783 (relacionado: https://www.df.cl/economia-y-politica/macro/las-alertas-que-levantaron-dos-academicos-de-la-uai-por-la-adopcion-de-la)
+**Qué es:** Nota sobre un experimento con unos 710 dueños de micronegocios en Chile: ver un caso exitoso de uso de ChatGPT mejoró lo que esperaban ganar, pero meses después no lo usaban más que antes; los autores concluyen que convencer del beneficio no resuelve el costo de ponerse a hacerlo. No pudimos abrir el artículo completo ni el paper: verificar autores y cifras antes de citarlo.
+**Ángulo para Nexo.IA:** Video de opinión con dato duro: "Ver tutoriales de IA no te va a cambiar el negocio. Esto sí".
+- Contexto del problema: el dueño consume contenido de IA, se entusiasma y el lunes vuelve a hacer todo igual porque no tiene tiempo para implementar.
+- Qué se probaría: elegir con un negocio real (o ficticio) una sola tarea repetitiva, dejarla funcionando en una sesión de 1 hora y medir el tiempo ahorrado en la semana siguiente.
+- Resultado esperado: mostrar que la diferencia no es la información sino el acompañamiento y empezar con algo pequeño; refuerza por qué existe un servicio como Nexo.IA sin sonar a venta.
+- Objeción típica: "entonces este video tampoco me sirve" → por eso termina con una tarea concreta para hacer hoy, de 20 minutos, y no con otra lista de herramientas.
