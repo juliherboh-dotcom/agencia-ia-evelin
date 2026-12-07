@@ -1069,3 +1069,52 @@ _Nota de la corrida: semana con poca noticia fechada y verificable (varios sitio
 - Qué se probaría: elegir con un negocio real (o ficticio) una sola tarea repetitiva, dejarla funcionando en una sesión de 1 hora y medir el tiempo ahorrado en la semana siguiente.
 - Resultado esperado: mostrar que la diferencia no es la información sino el acompañamiento y empezar con algo pequeño; refuerza por qué existe un servicio como Nexo.IA sin sonar a venta.
 - Objeción típica: "entonces este video tampoco me sirve" → por eso termina con una tarea concreta para hacer hoy, de 20 minutos, y no con otra lista de herramientas.
+
+## Semana del 2026-12-07
+
+> Nota de la corrida: esta semana la sesión no pudo abrir la mayoría de los sitios de noticias (bloqueo de red), así que los resúmenes salen de los resultados de búsqueda y no de leer cada artículo completo. Solo se revisó directamente GitHub. Verificar cifras en la fuente antes de citarlas en un video.
+
+### 1. ChatGPT abre "dots" a los usuarios Plus de todo el mundo: asistentes que trabajan solos con su propio computador en la nube
+**Fuente:** https://smallbiztrends.com/openai-expands-proactive-chatgpt-dots-to-plus-users-worldwide/ (también: https://betanews.com/article/chatgpt-dots-plus-europe-wallet/)
+**Qué es:** Según la cobertura, desde el 2 de diciembre los "dots" (agentes que siguen trabajando en segundo plano, lanzados el 29 de septiembre) llegan a los planes Plus en todo el mundo, además de Pro, Business y Enterprise. Las fuentes no coinciden del todo en qué planes Business los incluyen ni en la velocidad del despliegue.
+**Ángulo para Nexo.IA:** Prueba en cámara: "Le di a ChatGPT una tarea de mi negocio para que la hiciera solo durante la semana. Esto pasó".
+- Contexto del problema: el dueño de pyme usa ChatGPT como un chat de preguntas y respuestas, pero sigue haciendo a mano el seguimiento semanal (precios de la competencia, revisar correos de proveedores, recordar cotizaciones pendientes).
+- Qué se probaría: crear un "dot" con una tarea recurrente y acotada (por ejemplo, revisar cada lunes los precios de 5 productos en 3 tiendas chilenas y entregar una tabla), y mostrar qué hizo bien, qué inventó y dónde pidió permiso.
+- Resultado esperado: una regla simple para el público: delegar primero tareas de "buscar y resumir", no las de "enviar y pagar"; y medir cuántos minutos se ahorran en la semana.
+- Objeción típica: "pago Plus y nunca lo uso más allá del chat" → justamente: el plan que ya pagas trae un asistente que trabaja mientras atiendes el local; el video muestra cómo activarlo en 10 minutos.
+
+### 2. Reporte de Hatz AI: cerca de la mitad de las tareas de IA en pequeñas empresas ya corren solas, y el 55% de los empleados usa IA no autorizada
+**Fuente:** https://www.channelinsider.com/ai/building-channel-revenue/hatz-ai-report-smb-automation-msp-monetization/ (mirada crítica: https://www.selfemployed.com/?p=105957 ; dato de la Reserva Federal: https://www.pymnts.com/news/artificial-intelligence/2026/small-businesses-find-their-next-hire-may-be-an-ai-agent/)
+**Qué es:** Informe publicado el 3 de diciembre con datos de ~18.000 usuarios de su plataforma: las tareas autónomas pasaron de 24% en enero a ~48% en octubre. También cita que el 55% de los trabajadores admite usar herramientas de IA no aprobadas ("IA en la sombra"). Ojo: Hatz vende la plataforma que midió; es una señal, no un censo. En paralelo, PYMNTS (7 de diciembre) cita datos de la Reserva Federal de EE.UU.: 46% de las pequeñas empresas con empleados ya usa IA.
+**Ángulo para Nexo.IA:** Mito vs. realidad: "Mito: en tu pyme nadie usa IA. Realidad: tus empleados probablemente ya la usan, sin que lo sepas".
+- Contexto del problema: el dueño cree que la IA "todavía no entra" a su negocio, mientras el vendedor pega datos de clientes en un chat gratuito para redactar cotizaciones.
+- Qué se probaría: una encuesta anónima de 3 preguntas al equipo de una pyme real (¿usas IA?, ¿para qué?, ¿qué datos le pegas?) y comparar con lo que el dueño creía.
+- Resultado esperado: pasar de prohibir a ordenar: una política de una página (qué herramientas sí, qué datos nunca) y elegir una tarea para automatizar "oficialmente".
+- Objeción típica: "eso es en EE.UU." → la encuesta se hace en un negocio chileno en cámara; y con la ley de datos personales en camino, pegar el RUT de un cliente en una IA cualquiera es un riesgo real.
+
+### 3. BID Lab y Digevo amplían PowerCamp: meta de 10.000 mipymes de Chile y Latinoamérica con mentoría apoyada en IA
+**Fuente:** https://www.iadb.org/es/noticias/bid-lab-y-digevo-ventures-impulsan-10000-mipymes-de-chile-y-america-latina-con-powercamp (nota de prensa del 1 de diciembre: https://www.cooperativa.cl/noticias/economia/pymes/powercamp-la-apuesta-que-busca-impulsar-a-mas-de-10-mil-pymes-mediante-ia/2026-12-01/171458.html)
+**Qué es:** Presentado en EtMday 2026, el programa combina diagnóstico, formación práctica y mentoría digital 24/7 con "Darwin", un asistente conversacional basado en IA. Según el anuncio, en el piloto de la Región Metropolitana 8 de cada 10 microemprendedores aumentaron sus ventas. No encontramos en los resúmenes el costo ni el proceso de postulación: revisarlo antes de recomendarlo.
+**Ángulo para Nexo.IA:** Video de servicio: "Hay un programa con IA para 10 mil pymes. Te cuento qué es y si te conviene".
+- Contexto del problema: el microemprendedor quiere ayuda para vender más pero no puede pagar una consultora, y no sabe qué programas existen.
+- Qué se probaría: revisar el sitio de PowerCamp, postular (o simular la postulación) y mostrar el diagnóstico que entrega el mentor con IA; compararlo con lo que un dueño obtendría pidiéndole lo mismo a ChatGPT.
+- Resultado esperado: una recomendación honesta: para qué tipo de negocio sirve (micro, inicio) y cuándo ya hace falta implementar procesos, no solo recibir consejos.
+- Objeción típica: "un mentor robot no conoce mi negocio" → se muestra que el valor está en el seguimiento semanal (microtareas) más que en el consejo; y se cruza con el hallazgo del 30 de noviembre: el problema no es saber, es hacerlo.
+
+### 4. Barómetro CNC: 4 de cada 10 empresas del comercio usan IA, pero solo un tercio automatiza procesos y 7 de cada 10 no usa CRM
+**Fuente:** https://www.mediabanco.com/?p=370409 (relacionado: https://www.radioagricultura.cl/noticias/empresas-del-comercio-casi-7-de-cada-10-aun-no-utilizan-herramientas-para-gestionar-a-sus-clientes_20261116/ ; resumen de esta semana: https://www.ovejeronoticias.cl/2026/12/la-inteligencia-artificial-y-el-comercio-en-chile-40-de-las-empresas-estan-ensayando-aplicaciones/)
+**Qué es:** El Barómetro de Adaptación Tecnológica de la Cámara Nacional de Comercio (medición de julio de 2026, que circula de nuevo esta semana) registra 39,9% de uso de IA y 22,7% que la incorporó o amplió en los últimos seis meses; pero solo 34,2% usa automatización y 32,5% CRM. Las micro (61,2 puntos) quedan muy por detrás de las grandes (83,6). Cifras desde prensa; no revisamos el PDF de la CNC.
+**Ángulo para Nexo.IA:** Video con dato duro: "Tu negocio usa IA para escribir posts, pero anota los clientes en un cuaderno".
+- Contexto del problema: la pyme adopta la IA "de vitrina" (textos, imágenes) y se salta lo que más plata deja: tener ordenados a sus clientes y hacerles seguimiento.
+- Qué se probaría: tomar la lista de clientes desordenada de un negocio (WhatsApp, cuaderno, Excel), pedirle a la IA que la limpie y la convierta en una planilla o CRM gratuito, y armar un recordatorio automático de recompra.
+- Resultado esperado: mostrar en pantalla la diferencia entre "usar IA" y "automatizar": de una lista inútil a 20 clientes a los que se les puede escribir hoy.
+- Objeción típica: "un CRM es para empresas grandes" → se muestra uno gratis o una planilla de Google, y que ChatGPT ya se conecta a CRMs como Salesforce (plugin en beta anunciado el 2 de diciembre), señal de hacia dónde va todo.
+
+### 5. GitHub trending: "AutoClip" (~23 mil estrellas), convierte un video largo en clips cortos con subtítulos para Reels y TikTok
+**Fuente:** https://github.com/zhouxiaoka/autoclip (en https://github.com/trending?since=weekly, ~4.200 estrellas esta semana)
+**Qué es:** Herramienta gratuita y de código abierto (licencia MIT) que detecta los mejores momentos de un video largo o de una transmisión en vivo, sigue a quien habla, pone subtítulos y genera portada y título. Tiene app de escritorio para Mac (Apple Silicon) y Windows; corta el video en tu computador y puede usar IA en la nube (con tu clave) o funcionar sin internet con modelos locales.
+**Ángulo para Nexo.IA:** Prueba en cámara: "Grabé 30 minutos hablando de mi negocio y una IA gratis me sacó 10 Reels".
+- Contexto del problema: el dueño sabe que tiene que publicar videos cortos, pero no tiene tiempo de editar ni plata para un community manager.
+- Qué se probaría: grabar una charla o un en vivo de un negocio chileno (o un video propio de Evelin), pasarlo por AutoClip y mostrar qué clips elige, cómo quedan los subtítulos en español chileno y cuánto hay que corregir.
+- Resultado esperado: un flujo de "grabo una vez al mes, publico todo el mes", con el tiempo real que tomó vs. editar a mano.
+- Objeción típica: "eso es para programadores, está en GitHub" → se muestra que trae instalador normal para Windows y Mac; y se advierte qué datos salen del computador si se usa IA en la nube.
