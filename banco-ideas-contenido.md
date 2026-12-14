@@ -1118,3 +1118,61 @@ _Nota de la corrida: semana con poca noticia fechada y verificable (varios sitio
 - Qué se probaría: grabar una charla o un en vivo de un negocio chileno (o un video propio de Evelin), pasarlo por AutoClip y mostrar qué clips elige, cómo quedan los subtítulos en español chileno y cuánto hay que corregir.
 - Resultado esperado: un flujo de "grabo una vez al mes, publico todo el mes", con el tiempo real que tomó vs. editar a mano.
 - Objeción típica: "eso es para programadores, está en GitHub" → se muestra que trae instalador normal para Windows y Mac; y se advierte qué datos salen del computador si se usa IA en la nube.
+
+## Semana del 2026-12-14
+
+> Nota de la corrida: igual que la semana pasada, la sesión no pudo abrir la mayoría de los sitios de noticias (bloqueo de red); los resúmenes salen de resultados de búsqueda y solo GitHub se revisó directamente. Verificar cifras y disponibilidad en Chile en la fuente antes de citarlas en un video.
+
+### 1. Meta suma conectores a Muse para pymes (HubSpot, Xero, Zendesk, Gusto, Hootsuite, Adobe) y ya está en México, primer país de Latinoamérica
+**Fuente:** https://about.fb.com/ltam/news/2026/12/haz-mas-y-haz-crecer-tu-negocio-con-muse-para-pequenas-y-medianas-empresas/ (detalle de integraciones, 10 de diciembre: https://smallbiztrends.com/meta-expands-muse-for-small-business-with-seven-new-integrations/ ; llegada a México: https://expansion.mx/tecnologia/2026/11/05/muse-el-agente-de-meta-llega-a-mexico)
+**Qué es:** Muse es el agente de IA de Meta para pequeños negocios (gratis con límites; Meta probará planes pagados). Esta semana sumó conexiones a CRM, contabilidad, atención al cliente y redes, y Meta recalca que "nada se publica, se envía ni se gasta sin tu aprobación". No encontramos confirmación de que esté disponible en Chile todavía.
+**Ángulo para Nexo.IA:** "El agente de Meta para pymes ya llegó a México. ¿Qué pasa cuando llegue a Chile?"
+- Contexto del problema: la pyme chilena vive en Instagram, Facebook y WhatsApp, pero sus ventas, clientes y boletas están en otras herramientas que no conversan entre sí.
+- Qué se probaría: revisar (con VPN/cuenta de prueba o con un negocio mexicano conocido) qué hace Muse con un caso concreto: "mira mis anuncios y dime cuáles generaron clientes reales", y comparar con hacerlo a mano.
+- Resultado esperado: una lista simple para que el dueño chileno se prepare desde ya: tener ordenada la página de Facebook, el catálogo y la lista de clientes en una herramienta conectable.
+- Objeción típica: "no le voy a dar a Meta acceso a mis números" → se muestra el control de aprobación y qué cuentas eliges compartir; y se habla con honestidad de cuándo sí y cuándo no conviene.
+
+### 2. Google lanza el "agente de Gemini" y los "minis" dentro de Gmail, Drive y Docs, partiendo por planes Business Standard y Plus
+**Fuente:** https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace (cobertura, 9 de diciembre: https://9to5google.com/2026/12/09/gemini-agent-google-workspace/ ; https://www.unite.ai/google-begins-phased-global-rollout-of-gemini-agent-for-work/)
+**Qué es:** Un agente que hace tareas de varios pasos entre las apps de Workspace y servicios conectados, más "minis": agentes pequeños especializados en una tarea. El despliegue es gradual y global; según los resúmenes, Business Starter solo tiene la app aparte, no el agente dentro de Gmail/Docs. Precio y cobertura en español aún sin detallar.
+**Ángulo para Nexo.IA:** Prueba en cámara: "Le pedí al agente de Google que hiciera mi lunes administrativo".
+- Contexto del problema: muchas pymes chilenas ya pagan Google Workspace por el correo con dominio propio, pero solo usan Gmail; el lunes se va en responder cotizaciones, buscar archivos y armar la planilla semanal.
+- Qué se probaría: crear un "mini" que cada lunes revise los correos de cotizaciones pendientes, arme un resumen en una planilla y deje borradores de respuesta (sin enviarlos).
+- Resultado esperado: tiempo antes/después y una recomendación de qué plan de Workspace conviene a una pyme de 3 a 10 personas, considerando que el agente viene en Standard y no en Starter.
+- Objeción típica: "es otra suscripción más" → se compara el costo de subir de plan con las horas que se recuperan; y si no conviene, se dice.
+
+### 3. Google lanza Gemini Transcribe 1: transcribir una hora de audio cuesta cerca de US$0,19
+**Fuente:** https://www.eweek.com/news/google-gemini-transcribe-1-live-1/ (también: https://www.testingcatalog.com/google-launches-gemini-transcribe-1-and-transcribe-live-1/)
+**Qué es:** Dos modelos nuevos de voz a texto (10 de diciembre): uno para grabaciones largas y otro para llamadas en vivo. Soporta 93 idiomas, permite agregar hasta 1.000 palabras propias (nombres de productos, comunas, jerga) y se usa vía Google AI Studio o API; el precio indicado es del plan pagado de la API.
+**Ángulo para Nexo.IA:** Mito vs. realidad: "Mito: los audios de WhatsApp de tus clientes son imposibles de ordenar. Realidad: transcribir una hora cuesta menos de 200 pesos".
+- Contexto del problema: pedidos, reclamos y cotizaciones llegan en audios de WhatsApp de 3 minutos que nadie anota; se pierden detalles y ventas.
+- Qué se probaría: tomar 10 audios reales (con permiso) con chilenismos y nombres de productos, transcribirlos en AI Studio con y sin vocabulario personalizado, y que la IA los convierta en una tabla de pedidos.
+- Resultado esperado: mostrar cuántos errores comete con el "cachai" y los nombres propios, y el flujo final: audio → texto → fila en la planilla de pedidos.
+- Objeción típica: "eso es para programadores, dice API" → se muestra que AI Studio funciona en el navegador para probar; y que el paso automático completo (sin copiar y pegar) es justamente lo que implementa una agencia.
+
+### 4. Premio Chile PotencIA 2026: 40 proyectos de IA hecha en Chile seleccionados; la premiación es este 17 de diciembre
+**Fuente:** https://www.mch.cl/chile-potencia-2026-anuncia-sus-proyectos-seleccionados/ (anuncio original de Fundación País Digital, 1 de diciembre: https://paisdigital.org/2026/12/01/chile-potencia-2026-anuncia-sus-proyectos-seleccionados-la-ia-chilena-ya-opera-en-diversos-sectores-y-llega-a-20-paises/)
+**Qué es:** El premio nacional de IA recibió 220 postulaciones (grandes empresas, pymes, startups y otras organizaciones) y seleccionó 40, diez por categoría; los ganadores se anuncian el 17 de diciembre. No pudimos ver la lista completa de la categoría pyme.
+**Ángulo para Nexo.IA:** Serie corta "IA chilena que funciona": reaccionar a los ganadores de la categoría pyme la semana del 17.
+- Contexto del problema: el dueño de pyme cree que la IA "de verdad" es cosa de Silicon Valley o de empresas grandes, y no tiene ejemplos cercanos.
+- Qué se probaría: elegir 2-3 ganadores o finalistas de pymes, explicar en 60 segundos qué problema resolvieron, y "traducir" cada caso a un negocio común (almacén, taller, clínica).
+- Resultado esperado: posicionar a Evelin como la voz que sigue la IA aplicada en Chile, con casos locales y datos verificables.
+- Objeción típica: "esos ganan premios porque tienen plata para invertir" → se separa qué parte del caso requiere desarrollo a medida y qué parte una pyme puede copiar con herramientas que ya existen.
+
+### 5. GitHub trending: "Sellbird" (~11 mil estrellas), una IA que busca prospectos, escribe correos en frío y responde, usando tu plan de Claude o ChatGPT
+**Fuente:** https://github.com/ethanplusai/sellbird (en https://github.com/trending?since=weekly, ~2.300 estrellas esta semana)
+**Qué es:** Plataforma de código abierto (licencia AGPL) que encuentra empresas y personas que deciden, verifica correos, redacta correos personalizados, los envía y gestiona las respuestas; por defecto nada sale sin tu aprobación. Requiere instalarla desde la terminal y conectar un correo de envío; recomienda "calentar" el correo y usar un dominio aparte. Está pensada para el mercado de EE.UU.
+**Ángulo para Nexo.IA:** Mito vs. realidad: "Mito: una IA puede conseguirte clientes mandando mil correos sola. Realidad: así es como terminas en spam".
+- Contexto del problema: las pymes B2B chilenas (servicios, distribuidoras) dependen del boca a boca y no tienen tiempo de prospectar; la promesa de "un vendedor IA" es muy tentadora.
+- Qué se probaría: usar la lógica de Sellbird (no necesariamente la herramienta) para preparar 20 correos personalizados a empresas de una comuna, revisarlos a mano y enviarlos desde un dominio secundario, midiendo respuestas.
+- Resultado esperado: un "semáforo" de prospección con IA: investigar y redactar, verde; enviar en masa sin revisar, rojo; con la tasa real de respuesta del experimento.
+- Objeción típica: "¿esto es legal en Chile?" → se explica que el correo comercial debe permitir darse de baja y que la nueva ley de datos personales (ver ítem 6) exigirá cuidar de dónde salen los contactos; se recomienda prospección acotada y personalizada, no masiva.
+
+### 6. Seguimiento: confirmado, la Ley 21.855 posterga la ley de datos personales al 15 de octubre de 2027, sin cambiar las obligaciones
+**Fuente:** https://www.diarioconstitucional.cl/legislativo/publican-ley-que-posterga-la-entrada-en-vigor-de-la-normativa-sobre-proteccion-de-datos-personales (análisis: https://www.garrigues.com/es_ES/noticia/chile-aplaza-octubre-2027-entrada-vigencia-nueva-ley-proteccion-datos-personales-modifica ; opinión "cambió la fecha, no las obligaciones": https://www.diarioconstitucional.cl/cartas-al-director/ley-21855-cambio-la-fecha-no-las-obligaciones)
+**Qué es:** Cierra el tema que quedó abierto la semana pasada: la ley publicada a fines de noviembre aplaza la entrada en vigencia de la Ley 21.719 desde el 1 de diciembre de 2026 al 15 de octubre de 2027 y amplía el consejo de la futura Agencia de Protección de Datos. Las obligaciones de fondo no cambian.
+**Ángulo para Nexo.IA:** Video "10 meses de gracia: qué hacer con tus datos de clientes antes de octubre de 2027".
+- Contexto del problema: algunas pymes escucharon "se postergó" y entendieron "ya no aplica"; mientras tanto suben listas de clientes con RUT y teléfono a chatbots y herramientas de IA sin pensarlo.
+- Qué se probaría: un checklist de 5 puntos aplicado en vivo a una pyme real: dónde están los datos de clientes, quién los ve, a qué herramientas de IA se pegan, cómo se borran, cómo se avisa si se filtran.
+- Resultado esperado: una plantilla descargable (lead magnet) y un mensaje claro: implementar IA y automatización bien hecha incluye ordenar los datos desde el principio.
+- Objeción típica: "falta casi un año, lo veo después" → se muestra que ordenar los datos es la misma tarea que se necesita para automatizar ventas y seguimiento, así que se gana dos veces.
