@@ -1176,3 +1176,61 @@ _Nota de la corrida: semana con poca noticia fechada y verificable (varios sitio
 - Qué se probaría: un checklist de 5 puntos aplicado en vivo a una pyme real: dónde están los datos de clientes, quién los ve, a qué herramientas de IA se pegan, cómo se borran, cómo se avisa si se filtran.
 - Resultado esperado: una plantilla descargable (lead magnet) y un mensaje claro: implementar IA y automatización bien hecha incluye ordenar los datos desde el principio.
 - Objeción típica: "falta casi un año, lo veo después" → se muestra que ordenar los datos es la misma tarea que se necesita para automatizar ventas y seguimiento, así que se gana dos veces.
+
+## Semana del 2026-12-21
+
+> Nota de la corrida: otra vez la sesión no pudo abrir la mayoría de los sitios de noticias (bloqueo de red); los resúmenes salen de resultados de búsqueda y solo GitHub se revisó directamente. Verificar cifras, planes y disponibilidad en Chile en la fuente antes de citarlas en un video.
+
+### 1. Chile PotencIA 2026: el premio pyme fue para "Cero", de Botlab, una IA que confirma horas médicas y recupera las citas perdidas
+**Fuente:** https://pisapapeles.net/chile-potencia-2026-premia-aplicaciones-de-ia-en-salud-derecho-y-mineria/ (también: https://www.tabulado.net/chile-potencia-2026-premia-a-boneview-cero-trifolia-y-bright-por-sus-aplicaciones-de-ia/)
+**Qué es:** Cierra el ítem 4 de la semana pasada. En la premiación del 17 de diciembre ganaron BoneView (Mutual de Seguridad), Cero (Botlab), Trifolia (asistente jurídico) y Bright (Enaex). En la categoría pymes ganó Cero con "Más pacientes atendidos, menos citas perdidas": se conecta a la agenda de centros de salud, confirma y recuerda horas por mensaje y ofrece los cupos liberados a la lista de espera. Los otros finalistas pyme fueron UmmIA y Card-IA HUB.
+**Ángulo para Nexo.IA:** Video "La IA que ganó el premio pyme no escribe poemas: confirma horas".
+- Contexto del problema: cualquier negocio con agenda (clínica dental, kine, peluquería, taller) pierde plata con las personas que no llegan, y la secretaria pasa la mañana llamando para confirmar.
+- Qué se probaría: armar una versión simple para un negocio pequeño: recordatorio automático por WhatsApp 24 horas antes con botón "confirmo / no puedo", y si cancela, aviso a los 3 primeros de la lista de espera. Medir cuántas horas perdidas se recuperan en 2 semanas.
+- Resultado esperado: un caso con números ("de X horas perdidas a la semana bajamos a Y") y el mensaje de que la IA que más rinde en una pyme es la aburrida.
+- Objeción típica: "mis clientes son mayores y no contestan mensajes" → se muestra que el recordatorio se puede ofrecer también por llamada o SMS, y que basta con que confirme una parte para que valga la pena.
+
+### 2. Reporte de Quo: casi 1 de cada 5 pequeñas empresas ya tiene una IA contestando el teléfono (eran 4,4% hace un año)
+**Fuente:** https://www.prnewswire.com/news-releases/the-smallest-businesses-are-winning-the-ai-adoption-race-new-quo-research-finds-302962594.html (reporte: https://www.quo.com/blog/ai-front-office-report/)
+**Qué es:** Con datos de más de 100 mil negocios de EE.UU. y Canadá (313 millones de llamadas), Quo dice que en octubre de 2026 el 19,3% tenía un agente de IA listo para contestar llamadas. Los negocios más chicos son los que más crecieron, y en ellos la IA contesta más de 1 de cada 3 llamadas fuera de horario. Los oficios (gasfíter, electricista, techador) lideran: 1 de cada 4 la usa. Ojo: son clientes de Quo, no una muestra representativa.
+**Ángulo para Nexo.IA:** Mito vs. realidad: "Mito: la IA telefónica es para call centers. Realidad: quienes más la usan son los gasfíteres que trabajan solos".
+- Contexto del problema: el maestro o la dueña de un negocio chico no puede contestar mientras trabaja, y una llamada perdida fuera de horario es un cliente que llama al siguiente de la lista.
+- Qué se probaría: contar durante una semana cuántas llamadas pierde un negocio real (registro del celular) y simular qué habría hecho una IA: tomar nombre, comuna y problema, y agendar visita o mandar un WhatsApp de respuesta.
+- Resultado esperado: un cálculo simple "llamadas perdidas × ticket promedio = plata que se va" y una demostración de una llamada contestada por IA en español chileno.
+- Objeción típica: "a mis clientes les molesta hablar con un robot" → se muestra que la IA solo contesta cuando el dueño no puede (fuera de horario o con la línea ocupada), y que dice desde el principio que es un asistente.
+
+### 3. Navidad 2026: el 17% de los chilenos usa o piensa usar IA para elegir regalos, y algunas marcas podrían quedar fuera de las recomendaciones
+**Fuente:** https://www.radioagricultura.cl/noticias/nacional/compras-navidenas-chatgpt-inteligencia-artificial-regalos_20261213/ (también: https://www.publimetro.cl/tecnologia/2026/12/02/chatgpt-comienza-a-influir-en-las-compras-navidenas-de-los-chilenos-y-algunas-marcas-podrian-quedar-fuera/ ; contexto sobre perfiles de negocio en ChatGPT: https://www.fonearena.com/blog/496812/openai-rolls-businesses-chatgpt.html)
+**Qué es:** Según la Encuesta de Navidad de la CNC, el 17% de los consumidores ya usó o usará ChatGPT o Gemini para buscar regalos. En paralelo, OpenAI tiene en beta "Businesses in ChatGPT", donde los negocios reclaman su perfil y (en ciertos países y rubros) publican un agente que responde a clientes; la elegibilidad fuera de EE.UU. no está clara.
+**Ángulo para Nexo.IA:** Video "Le pregunté a ChatGPT dónde comprar un regalo en [comuna]. ¿Apareció tu negocio?".
+- Contexto del problema: la pyme invierte en Instagram y Google Maps, pero no sabe qué dice la IA de ella cuando un cliente le pide una recomendación.
+- Qué se probaría: hacer en vivo 5 preguntas típicas ("tienda de regalos en Ñuñoa", "torta de Navidad en Viña") en ChatGPT y Gemini, anotar qué negocios aparecen y por qué (reseñas, sitio web con horarios y precios, ficha de Google ordenada).
+- Resultado esperado: un checklist de 5 cosas para que la IA entienda tu negocio (sitio con información clara, ficha de Google completa, reseñas recientes, catálogo con precios, revisar si se puede reclamar el perfil en ChatGPT).
+- Objeción típica: "17% es poco, mis clientes me buscan en Instagram" → se responde que hoy es poco, pero es la misma curva que tuvo Google Maps; ordenar la información sirve igual para Google, Instagram y la IA.
+
+### 4. OpenAI lanza "ChatGPT for Marketing": un plugin que conecta ChatGPT con Canva, HubSpot, Mailchimp, Shopify y otras herramientas
+**Fuente:** https://www.cmswire.com/digital-marketing/openai-launches-chatgpt-for-marketing-with-plugin-for-hubspot-canva-and-more/ (página del plugin: https://openai.com/business/plugins/marketing/)
+**Qué es:** Lanzado el 18 de diciembre, es un espacio de marketing dentro de ChatGPT (planes Business y Enterprise) con un plugin que guarda la guía de marca y trabajos anteriores, y se conecta con Canva, Figma, HubSpot, Mailchimp, Shopify, Semrush y otras para investigar público, crear campañas y medir. La disponibilidad varía según plan y región.
+**Ángulo para Nexo.IA:** Prueba "Una campaña de verano en una tarde con ChatGPT, ¿sale algo usable?".
+- Contexto del problema: la pyme no tiene equipo de marketing; la dueña hace los posts de noche y cada uno sale con un estilo distinto.
+- Qué se probaría: cargar la guía de marca (colores, tono, logo, 10 posts anteriores) de un negocio real y pedirle una campaña de enero (3 posts, 1 correo y textos para avisos), conectada a Canva y Mailchimp; comparar con lo que hacía antes.
+- Resultado esperado: un antes/después honesto: qué salió listo para publicar, qué hubo que corregir y cuánto tiempo se ahorró.
+- Objeción típica: "eso es para empresas grandes, dice Enterprise" → se aclara que también aplica al plan Business (equipos chicos) y que, aun sin plugin, el truco que más sirve es tener la guía de marca escrita para dársela a cualquier IA.
+
+### 5. Google lanza Gemini Helium y lo activa en Workspace, incluidos los planes Business Starter, Standard y Plus
+**Fuente:** https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html
+**Qué es:** Desde el 18 de diciembre, Gemini Helium (un modelo más rápido y barato pensado para tareas de alto volumen) llega a la app de Gemini para los planes Business Starter a Plus, sin configuración; en Docs, Sheets, Slides y Apps Script se activa de forma gradual en las próximas semanas. Según la prensa, por API cuesta cerca de US$1,50 por millón de tokens de entrada y US$7,50 de salida.
+**Ángulo para Nexo.IA:** Video "La IA que ya tienes pagada y no usas: Gemini en tu Google Workspace".
+- Contexto del problema: muchas pymes chilenas pagan Google Workspace por el correo con dominio propio y no saben que ya incluye Gemini.
+- Qué se probaría: 3 tareas reales de oficina en una planilla y un documento de una pyme (ordenar una lista de pedidos, resumir 20 correos de clientes, armar una cotización desde una plantilla), midiendo tiempo con y sin Gemini.
+- Resultado esperado: un "lo que ya pagas y puedes usar el lunes", con los minutos ahorrados por tarea.
+- Objeción típica: "¿y mis datos quedan en Google entrenando su IA?" → se muestra qué dice Google para los planes Business sobre el uso de los datos y qué controles tiene el administrador, ligándolo a la ley de datos personales (vigente desde octubre de 2027).
+
+### 6. GitHub trending: "anarlog" (~12 mil estrellas), un notetaker de reuniones con IA que graba y transcribe en tu propio computador, sin bot en la llamada
+**Fuente:** https://github.com/fastrepl/anarlog (en https://github.com/trending?since=weekly, ~1.300 estrellas esta semana)
+**Qué es:** App gratuita y de código abierto (licencia MIT) para Mac, Windows y Linux (estas dos en beta) que graba el audio de la reunión, transcribe y resume. No necesita cuenta para grabar y tomar notas, guarda todo localmente y puede usar modelos de IA locales; las funciones en la nube son pagadas (Pro). Se instala con un instalador normal, sin terminal.
+**Ángulo para Nexo.IA:** Comparativa "Notetakers de IA: ¿quién se queda con lo que hablas con tus clientes?".
+- Contexto del problema: las pymes de servicios (contadores, abogados, consultoras, clínicas) quieren actas automáticas de reuniones, pero meter un bot que graba y sube todo a la nube incomoda a sus clientes.
+- Qué se probaría: grabar la misma reunión de prueba con anarlog (local) y con un notetaker en la nube; comparar calidad de transcripción en español chileno, resumen, tareas detectadas y dónde queda guardado el audio.
+- Resultado esperado: una tabla simple "privacidad vs. comodidad" y una recomendación según el tipo de negocio y la sensibilidad de los datos.
+- Objeción típica: "¿es legal grabar la reunión?" → se recomienda avisar siempre y pedir consentimiento al inicio, y se conecta con la ley de datos personales: guardar localmente reduce el riesgo, pero no reemplaza el aviso.
