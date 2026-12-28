@@ -1234,3 +1234,61 @@ _Nota de la corrida: semana con poca noticia fechada y verificable (varios sitio
 - Qué se probaría: grabar la misma reunión de prueba con anarlog (local) y con un notetaker en la nube; comparar calidad de transcripción en español chileno, resumen, tareas detectadas y dónde queda guardado el audio.
 - Resultado esperado: una tabla simple "privacidad vs. comodidad" y una recomendación según el tipo de negocio y la sensibilidad de los datos.
 - Objeción típica: "¿es legal grabar la reunión?" → se recomienda avisar siempre y pedir consentimiento al inicio, y se conecta con la ley de datos personales: guardar localmente reduce el riesgo, pero no reemplaza el aviso.
+
+## Semana del 2026-12-28
+
+> Nota de la corrida: semana floja por Navidad. Casi no aparecieron noticias fechadas entre el 22 y el 28 de diciembre, así que varios hallazgos son de los días previos (se indica la fecha). La sesión no pudo abrir los sitios de noticias (bloqueo de red): los resúmenes salen de resultados de búsqueda y solo GitHub se revisó directamente. No se pudieron leer TLDR AI, Ben's Bites, Reddit ni Hacker News. Verificar cifras y disponibilidad en Chile en la fuente antes de citarlas en un video.
+
+### 1. Armatec, pyme chilena de telecomunicaciones: con IA bajó sus operaciones fallidas del 30% al 7% y sus camiones vuelven casi dos horas antes
+**Fuente:** https://www.meganoticias.cl/nacional/538812-pyme-chilena-inteligencia-artificial-trabajadores-jornada-camiones-16-12-2026.html (16 de diciembre; también: https://www.diarioestrategia.cl/texto-diario/mostrar/6138015/pyme-chilena-ia-trabajadores-terminen-antes-jornada-camiones-vuelven-casi-horas-temprano ; sitio de la empresa: https://armatec.cl/sinatra/)
+**Qué es:** Armatec creó SINATRA, un sistema que coordina personas, vehículos y materiales combinando IA, reglas del negocio y validación humana. Entre marzo y septiembre de 2026 las operaciones fallidas habrían bajado del 30% al 7%; en una prueba con seis camiones en Recoleta, la salida puntual subió de 8% a 72%. Fue finalista de Chile PotencIA 2026. Las cifras parecen venir de la propia empresa y no encontramos una evaluación independiente.
+**Ángulo para Nexo.IA:** Video "Esta pyme chilena usó IA y el resultado fue llegar antes a la casa".
+- Contexto del problema: en negocios con gente en terreno (instaladores, despachos, mantención) el día se pierde en la mañana: falta un material, nadie sabe quién va en qué camión y la visita termina fallida.
+- Qué se probaría: una versión mínima para un negocio de 2 o 3 vehículos: una planilla con las visitas del día y un aviso automático por WhatsApp la tarde anterior con ruta, materiales y confirmación del cliente. Medir visitas fallidas y hora de salida durante 3 semanas.
+- Resultado esperado: un antes/después con dos números simples (visitas fallidas y hora de regreso), sin prometer que se repetirán los de Armatec.
+- Objeción típica: "ellos desarrollaron su propio sistema, yo no puedo" → se responde que lo copiable no es el software, sino el orden: medir las fallas, revisar los materiales el día antes y automatizar los avisos.
+
+### 2. Sercotec exigirá cursos gratuitos antes de postular a sus fondos 2027, y el Fondo Crece pide uno de digitalización
+**Fuente:** https://www.sercotec.cl/novedades-para-la-postulacion-a-fondos-concursables-de-sercotec/ (también: https://www.t13.cl/noticia/emprendedores/novedades-para-postulacion-fondos-concursables-sercotec-1-12-2026 ; https://www.chile-startups.com/2026/12/14/sercotec-capacitacion-previa-postular-fondos-2027/)
+**Qué es:** Anunciado a fines de noviembre: desde 2027 hay que completar cursos virtuales gratuitos antes de postular. Fondo Crece: "Introducción a la digitalización de la empresa" y "Gestión financiera". Digitaliza tu Almacén: "Almacenes de Chile" y "Contabilidad aplicada". Capital Semilla, Abeja y Pioneras: Canvas y Gestión Legal. Están en capacitacion.sercotec.cl. No encontramos fechas de apertura ni montos para 2027.
+**Ángulo para Nexo.IA:** Post o video corto de servicio "Si quieres postular a Sercotec en 2027, haz esto en enero".
+- Contexto del problema: muchas pymes se enteran del fondo cuando ya abrió; ahora, sin los cursos hechos antes, quedarían fuera aunque tengan un buen proyecto.
+- Qué se probaría: que Evelin haga el curso de digitalización del Fondo Crece y cuente cuánto demora, qué enseña y qué le falta; de paso, armar un ejemplo de proyecto de automatización (agenda, cotizaciones, inventario) con costos y resultado medible.
+- Resultado esperado: una lista guardable con cada fondo y sus cursos, más una plantilla de una página para describir el proyecto.
+- Objeción típica: "esos fondos nunca los gana gente como uno" → no se promete ganar, pero los cursos son gratis y el proyecto bien escrito sirve igual. Aclarar que hay que revisar en las bases si se puede financiar automatización.
+
+### 3. Seguimiento: Meta empezó a sacar de WhatsApp a los asistentes de IA generales de terceros (14 de diciembre)
+**Fuente:** https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html (también: https://finance.yahoo.com/technology/ai/articles/meta-closing-whatsapp-outside-ai-121815040.html ; efecto en bots de negocios: https://aiautomationglobal.com/blog/whatsapp-business-api-ai-assistant-ban-business-chatbots-2026)
+**Qué es:** La regla ya estaba en el banco; lo nuevo es que se está aplicando. Los "ChatGPT dentro de WhatsApp" de otras empresas no pueden usar la API de WhatsApp Business en la mayoría de los países; el primer caso conocido es Instinct. Según la cobertura, la norma apunta a servicios donde la IA es el producto principal, no al bot de una tienda que responde pedidos u horas. No encontramos una lista oficial de excepciones, y las fuentes difieren en los países excluidos.
+**Ángulo para Nexo.IA:** Video "¿WhatsApp va a bloquear el bot de tu negocio? Mito vs. realidad".
+- Contexto del problema: el titular "Meta prohíbe la IA en WhatsApp" asusta a quien ya pagó por un bot o está por contratarlo.
+- Qué se probaría: pasarle 3 preguntas al bot de un negocio real: ¿responde solo temas del negocio?, ¿qué hace si le piden una receta o una tarea del colegio?, ¿deriva a una persona? Luego, ajustar lo que falle.
+- Resultado esperado: un semáforo de riesgo (verde: pedidos, horas, precios; amarillo: conversa de todo; rojo: es un asistente general) y 3 preguntas para hacerle al proveedor.
+- Objeción típica: "entonces mejor no dependo de WhatsApp" → se concede que depender de una sola plataforma es un riesgo real; la respuesta es guardar los contactos y el historial en un sistema propio, no dejar el canal donde están los clientes.
+
+### 4. Los "dots" de ChatGPT ahora tienen correo propio, también en el plan Plus
+**Fuente:** https://www.slate.co.il/en/news/2026-12-17-chatgpt-dots-email-address-now-on-plus (17 de diciembre; también: https://thewincentral.com/openai-dotmail-chatgpt-plus-dots-email-addresses/ ; uso con facturas de proveedores: https://thefoundersinn.cool/blog/chatgpt-dots-email-supplier-invoices)
+**Qué es:** Los dots, los asistentes de ChatGPT que trabajan solos (ver semana del 2026-12-07), pueden recibir y enviar correos desde su propia dirección. Partió el 8 de diciembre en Pro y Business, y desde mediados de mes llega gradualmente a Plus. Se le puede reenviar una factura o cotización, o pedirle que consulte a un proveedor. Las fuentes se contradicen sobre si siempre muestra un borrador antes de enviar. Falta confirmar disponibilidad en Chile.
+**Ángulo para Nexo.IA:** Prueba "Le di un correo a la IA para que cotizara con 3 proveedores".
+- Contexto del problema: cotizar es escribir el mismo correo a varios proveedores, perseguir respuestas y pasar todo a una planilla; por cansancio, se termina comprando donde siempre.
+- Qué se probaría: con proveedores avisados, pedirle al dot 3 cotizaciones del mismo insumo y una tabla con precio, plazo, despacho e IVA. Partir con la instrucción de no enviar nada sin aprobación y comprobar si la respeta.
+- Resultado esperado: tiempo real ahorrado, errores encontrados y una regla clara: la IA pregunta y compara, la persona negocia y compra.
+- Objeción típica: "¿y si le escribe una tontera a mi proveedor?" → se muestra la prueba con aprobación previa, se parte con proveedores de confianza y no se le entregan datos bancarios ni facultad para cerrar compras.
+
+### 5. Encuesta en EE.UU.: 74% de los pequeños negocios usa IA, y los que la usan declaran más contrataciones
+**Fuente:** https://www.uschamber.com/small-business/small-business-index-q4-2026 (15 de diciembre; comunicado: https://www.uschamber.com/economy/small-businesses-using-ai-are-more-optimistic-about-the-economy-hiring-and-investment-heading-into-2027)
+**Qué es:** Índice de la U.S. Chamber of Commerce y Justworks, con 751 dueños encuestados por Ipsos en octubre. El 74% usa IA en al menos un área. Entre quienes la usan, 23% aumentó personal en el último año, contra 9% entre quienes no. Es una asociación, no una prueba de causa: puede que los negocios que ya crecían sean los que adoptan IA. Los datos son de EE.UU., no de Chile.
+**Ángulo para Nexo.IA:** Video "¿La IA te hace contratar más o despedir? Lo que dice el dato y lo que no".
+- Contexto del problema: el dueño teme que el equipo lea "automatización" como "despidos", y por eso posterga la conversación.
+- Qué se probaría: sentarse con el equipo de una pyme de 5 personas, listar las tareas que cada uno odia hacer, automatizar una y preguntar dos semanas después en qué usaron ese tiempo.
+- Resultado esperado: un caso humano y honesto de qué cambió en el trabajo, más una pauta de 3 preguntas para conversar el tema con el equipo en enero.
+- Objeción típica: "eso pasa en Estados Unidos, acá es distinto" → se concede que el dato no es chileno ni prueba causa; por eso se muestra el caso local y se mide en vez de copiar la estadística.
+
+### 6. GitHub trending: "Cinetic" (~15 mil estrellas), videos de lanzamiento animados hechos con un agente de IA
+**Fuente:** https://github.com/Leonxlnx/cinetic (en https://github.com/trending?since=weekly, ~8.000 estrellas esta semana)
+**Qué es:** Herramienta gratuita (licencia MIT) que se suma a un agente como Claude Code o Codex: a partir de un encargo escribe el guion, anima textos e imágenes, sincroniza con la música y entrega el video. Requiere instalación técnica (Python, FFmpeg), así que no es para que el dueño la instale solo. Los sonidos del catálogo tienen licencias propias que hay que revisar.
+**Ángulo para Nexo.IA:** Prueba "Un video de lanzamiento para una pyme chilena hecho con IA: ¿pasa o no pasa?".
+- Contexto del problema: un video animado para presentar un producto suele quedar fuera del presupuesto de una pyme, que termina publicando una foto con texto encima.
+- Qué se probaría: hacer un video vertical de 20 segundos para un producto real, con sus fotos, precio y colores. Registrar horas de trabajo, costo de IA y número de correcciones, y pedirle a la audiencia que lo compare con un post normal.
+- Resultado esperado: un veredicto honesto de para qué alcanza (anuncio, promoción, explicación simple) y para qué sigue conviniendo grabar o contratar a alguien.
+- Objeción típica: "se va a notar que es IA y se verá falso" → se usan fotos reales del producto y la animación solo para textos y ritmo; si el resultado queda genérico, también se muestra.
